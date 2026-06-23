@@ -26,8 +26,11 @@ This submission contains all required materials for the Microsoft 365 Copilot pr
 - Task 2 Meeting Summary.docx  
   Contains the Meeting Summary document created for Task 2.
 
-- Task3_Supply_Chain_Issue_Analysis_Report.docx  
-  Contains the supply chain risk assessment data and analysis report created for Task 3.
+-Task3 Supply Chain Issue Analysis Report.docx
+ Contains the supply chain risk assessment report created for Task 3.
+
+- Task3 Supply Chain Report.xlsx 
+  Contains the supply chain risk assessment data for Task 3.
 
 - Task4_Supply_Chain_Issue_Compliance_report.pptx  
   Contains the stakeholder presentation slides, speaker notes, and data visualizations created for Task 4.
@@ -54,12 +57,12 @@ Deliverables:
 
 ### Task 3
 Used Microsoft 365 Copilot to analyze supply chain risk information and generate:
-- a supply chain issue analysis report
 - supporting risk assessment content
+- supply chain issue analysis report
 
 Deliverables:
-- Task3_Supply_Chain_Report_data.xlsx
-- Task3_Supply_Chain_Issue_Analysis_report.docx
+- Task3 Supply Chain Report.xlsx
+- Task3 Supply Chain Issue Analysis report.docx
 
 ### Task 4
 Used Microsoft 365 Copilot to create a stakeholder-facing presentation with:
